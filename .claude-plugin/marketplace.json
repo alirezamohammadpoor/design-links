@@ -1,0 +1,11 @@
+{
+  "name": "design-links",
+  "owner": { "name": "alirezamohammadpoor" },
+  "plugins": [
+    {
+      "name": "design-links",
+      "source": "./",
+      "description": "Design updates as links that zoom to the screen, with what changed and what is needed from you. For Paper and Figma."
+    }
+  ]
+}
